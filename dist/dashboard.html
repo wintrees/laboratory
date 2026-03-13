@@ -1,0 +1,48 @@
+
+<!doctype html>
+<html lang="ko">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Korean Value Dashboard (HTML Snapshot)</title>
+  <style>
+    body { font-family: Arial, sans-serif; margin: 24px; background: #f7f7f9; color: #222; }
+    .top { display:flex; gap:16px; flex-wrap:wrap; }
+    .card { background:white; border:1px solid #ddd; border-radius:10px; padding:14px; min-width:180px; }
+    .val { font-size: 24px; margin: 8px 0 4px 0; }
+    .delta { color:#666; margin:0; }
+    .grid { display:grid; grid-template-columns: repeat(auto-fit, minmax(320px, 1fr)); gap:16px; margin-top:16px; }
+    section { background:white; border:1px solid #ddd; border-radius:10px; padding:12px; }
+    table { width:100%; border-collapse:collapse; font-size:14px; }
+    th, td { border-bottom:1px solid #eee; text-align:left; padding:6px; }
+    .note { background:#eef6ff; border:1px solid #cfe3ff; border-radius:8px; padding:10px; margin:10px 0; }
+    small { color:#666; }
+  </style>
+</head>
+<body>
+  <h1>📊 Korean Value Context Dashboard (HTML)</h1>
+  <p><small>Freshness: metric_date=2025-02-01 | last_fetch=2026-03-13 01:34:00</small></p>
+
+  <div class="note">
+    <b>How to read:</b> 이 화면은 매수/매도 신호가 아니라 시장 맥락 확인용입니다.
+    먼저 Regime → Macro/Spread → Valuation 순서로 읽어보세요.
+  </div>
+
+  <div class="top">
+    <div class='card'><h3>Regime Summary</h3><p class='val'>Neutral</p><p class='delta'>score +0.00</p></div>
+    <div class='card'><h3>KOSPI PBR</h3><p class='val'>0.96 x</p><p class='delta'>Δ +0.01</p></div>
+    <div class='card'><h3>KRW/USD</h3><p class='val'>N/A</p></div>
+    <div class='card'><h3>Credit Spread Proxy</h3><p class='val'>148.00 bps</p><p class='delta'>Δ +3.00</p></div>
+    <div class='card'><h3>Export Cycle Proxy</h3><p class='val'>103.00 idx</p><p class='delta'>Δ +1.80</p></div>
+  </div>
+
+  <div class="grid">
+    <section><h3>Market: KOSPI PBR (최근 12개)</h3><table><thead><tr><th>Date</th><th>Value</th></tr></thead><tbody><tr><td>2025-01-02</td><td>0.95</td></tr><tr><td>2025-01-03</td><td>0.96</td></tr></tbody></table></section>
+    <section><h3>Macro: KRW/USD (최근 12개)</h3><table><thead><tr><th>Date</th><th>Value</th></tr></thead><tbody></tbody></table></section>
+    <section><h3>Korea Special: Credit Spread (최근 12개)</h3><table><thead><tr><th>Date</th><th>Value</th></tr></thead><tbody><tr><td>2025-01-02</td><td>145.00</td></tr><tr><td>2025-01-03</td><td>148.00</td></tr></tbody></table></section>
+    <section><h3>Korea Special: Export Cycle (최근 12개)</h3><table><thead><tr><th>Date</th><th>Value</th></tr></thead><tbody><tr><td>2025-01-01</td><td>101.20</td></tr><tr><td>2025-02-01</td><td>103.00</td></tr></tbody></table></section>
+  </div>
+
+  <p><small>Tip: 최신 데이터 반영하려면 <code>python scripts/update_data.py</code> 후 <code>python scripts/build_dashboard_html.py</code>를 다시 실행하세요.</small></p>
+</body>
+</html>

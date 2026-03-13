@@ -1,0 +1,44 @@
+{
+  "series": [
+    {
+      "code": "BOK_BASE_RATE",
+      "name": "Bank of Korea Base Rate",
+      "source": "ecos",
+      "source_series_id": "722Y001/0101000",
+      "frequency": "D",
+      "unit": "pct"
+    },
+    {
+      "code": "KRWUSD",
+      "name": "KRW/USD Exchange Rate",
+      "source": "fred",
+      "source_series_id": "DEXKOUS",
+      "frequency": "D",
+      "unit": "krw_per_usd"
+    },
+    {
+      "code": "KOSPI_VALUATION_PBR",
+      "name": "KOSPI valuation PBR (manual fallback)",
+      "source": "manual_csv",
+      "source_series_id": "data/manual_templates/kospi_valuation_sample.csv",
+      "frequency": "D",
+      "unit": "ratio"
+    },
+    {
+      "code": "CREDIT_SPREAD_PROXY",
+      "name": "Korean credit spread proxy (manual fallback)",
+      "source": "manual_csv",
+      "source_series_id": "data/manual_templates/credit_spread_proxy_sample.csv",
+      "frequency": "D",
+      "unit": "bps"
+    },
+    {
+      "code": "EXPORT_CYCLE_PROXY",
+      "name": "Export cycle proxy (manual difficult indicator)",
+      "source": "manual_csv",
+      "source_series_id": "data/manual_templates/export_cycle_proxy_sample.csv",
+      "frequency": "M",
+      "unit": "index"
+    }
+  ]
+}
